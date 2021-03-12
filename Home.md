@@ -99,29 +99,3 @@
 <td>Kredity</td>
 <td colspan="1">Credit</td>
 <td>Sp&ocirc;sob odmeny študenta za aktivitu vyučuj&uacute;cim.</td></tr></tbody></table>
-<h1><span style="color: rgb(0,0,0);">Use-case anal&yacute;za</span></h1>
-<h2>Subdom&eacute;na: ot&aacute;zky a odpovede</h2>
-<p><ac:link><ri:page ri:content-title="UC-01-001 Založenie ot&aacute;zky k vybran&eacute;mu predmetu" /><ac:plain-text-link-body><![CDATA[UC-01-001 Založenie otázky k vybranému predmetu]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-002 Zodpovedanie ot&aacute;zky" /><ac:plain-text-link-body><![CDATA[UC-01-002 Zodpovedanie otázky]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-003 Autorizovan&eacute; vyhodnotenie odpovede" /><ac:plain-text-link-body><![CDATA[UC-01-003 Autorizované vyhodnotenie odpovede]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-004 Zistenie aktu&aacute;lnych odpoved&iacute;" /><ac:plain-text-link-body><![CDATA[UC-01-004 Zistenie aktuálnych odpovedí]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-005 Zmena použ&iacute;vateľom zadan&eacute;ho pr&iacute;spevku" /><ac:plain-text-link-body><![CDATA[UC-01-005 Zmena používateľom zadaného príspevku]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-006 Automatick&eacute; založenie ot&aacute;zky mailom" /><ac:plain-text-link-body><![CDATA[UC-01-006 Automatické založenie otázky mailom]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-007 Označenie ot&aacute;zky za prospešn&uacute;" /><ac:plain-text-link-body><![CDATA[UC-01-007 Označenie otázky za prospešnú]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-008 Autorizovan&eacute; vyradenie ot&aacute;zky mimo predmetu" /><ac:plain-text-link-body><![CDATA[UC-01-008 Autorizované vyradenie otázky mimo predmetu]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-009 Vyhľad&aacute;vanie v ot&aacute;zkach vybran&yacute;ch predmetov" /><ac:plain-text-link-body><![CDATA[UC-01-009 Vyhľadávanie v otázkach vybraných predmetov]]></ac:plain-text-link-body></ac:link></p>
-<p><ac:link><ri:page ri:content-title="UC-01-010 Založenie konta pre študenta" /><ac:plain-text-link-body><![CDATA[UC-01-010 Založenie konta pre študenta]]></ac:plain-text-link-body></ac:link>&nbsp;</p>
-<h2>Subdom&eacute;na: spr&aacute;va syst&eacute;mu</h2>
-<p><ac:link><ri:page ri:content-title="UC-02-001 Založenie nov&eacute;ho predmetu" /><ac:plain-text-link-body><![CDATA[UC-02-001 Založenie nového predmetu]]></ac:plain-text-link-body></ac:link></p>
-<p>UC-02-002 Spr&aacute;va kont vyučuj&uacute;cich</p>
-<p>UC-02-003 Priradenie vyučuj&uacute;cich k predmetu</p>
-<p>UC-02-004 Zrušenie priradenia vyučuj&uacute;ceho k predmetu</p>
-<p>UC-02-005 Automatick&eacute; zablokovanie neakt&iacute;vneho konta</p>
-<p>UC-02-006 Automatick&eacute; vymazenie star&yacute;ch ot&aacute;zok a odpoved&iacute;</p>
-<h2>Subdom&eacute;na: často kladen&eacute; ot&aacute;zky</h2>
-<p>UC-03-001 Presun prospešnej ot&aacute;zky medzi často kladen&eacute; ot&aacute;zky</p>
-<p>UC-03-002 Vyhľad&aacute;vanie v často kladen&yacute;ch ot&aacute;zkach</p>
-<h2>Subdom&eacute;na: z&iacute;skavanie kreditov</h2>
-<p>UC-04-001 Odmena študenta za odpovede formou priradenia kreditov</p>
-<p><br /></p>
-<p><ac:image><ri:attachment ri:filename="Diskusia.png" /></ac:image></p>
