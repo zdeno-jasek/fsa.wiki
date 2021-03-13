@@ -98,4 +98,10 @@
 <tr>
 <td>Kredity</td>
 <td colspan="1">Credit</td>
-<td>Sp&ocirc;sob odmeny študenta za aktivitu vyučuj&uacute;cim.</td></tr></tbody></table>
+<td>Sp&ocirc;sob odmeny študenta za aktivitu vyučuj&uacute;cim.</td></tr>
+<tr>
+<td>Príloha</td>
+<td colspan="1">Attachment</td>
+<td>Subor prilozeny k otazke alebo odpovedi.</td></tr>
+
+</tbody></table>
